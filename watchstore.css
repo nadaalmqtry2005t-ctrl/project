@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background: #f8f9fa;
+  color: #333;
+}
+
+/* الترويسة */
+.page-header {
+  text-align: center;
+  background: white;
+  color: #34495e;
+  padding: 10px;
+}
+
+/* الشريط العلوي */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background: #34495e;
+  color: white;
+  padding: 10px 20px;
+  margin-right: 200px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.inputsearch {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border 0.3s;
+}
+
+.navbar input:focus {
+  border: 1px solid #2980b9;
+}
+
+.top-nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-img {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+/* الجرس */
+.notification {
+  position: relative;
+  cursor: pointer;
+}
+
+.notification i {
+  font-size: 22px;
+}
+
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-weight: bold;
+  animation: pulse 1.5s infinite;
+}
+
+/* حركة النبض */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.2);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* الشريط الجانبي */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 200px;
+  height: 100%;
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar .logo {
+  margin-bottom: 30px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+}
+
+.sidebar nav li {
+  margin: 15px 0;
+}
+
+.sidebar nav a {
+  text-decoration: none;
+  color: white;
+  display: block;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.sidebar nav a:hover {
+  background: #2980b9;
+}
+
+/* المحتوى */
+main {
+  margin-right: 220px;
+  padding: 20px;
+}
+
+.breadcrumb {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* البطاقات الإحصائية */
+.stats {
+  display: flex;
+  gap: 30px;
+  margin: 20px 0;
+}
+
+.card {
+  flex: 1;
+  background: #34495e;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* جدول المبيعات */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #34495e;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #34495e;
+}
+
+tr:hover {
+  background: #e0f7fa;
+}
+
+/* المنتجات */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.new-price {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+/* النموذج */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}
+
+input,
+textarea,
+button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background: #2980b9;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1f6391;
+}
+
+/* التذييل */
+footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+footer .social-links {
+  margin-top: 10px;
+}
+
+footer .social-links a {
+  color: white;
+  margin: 0 8px;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+footer .social-links a:hover {
+  color: #2980b9;
+}
